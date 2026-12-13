@@ -1,46 +1,46 @@
-# Job radar, 2026-12-12
+# Job radar, 2026-12-13
 
-**94 new** matching jobs today (1311 open in total). Top 15 new ones below.
+**15 new** matching jobs today (1312 open in total). Top 15 new ones below.
 
 Full list and application tracker: https://girimohan.github.io/remote-job-radar/
 
 | Score | Role | Job | Company | Open to | Why |
 |---|---|---|---|---|---|
-| 82 | AI / LLM Engineer | [Stradem / Full-Stack Engineer (TypeScript, React, Cloudflare Workers) / REMOTE (](https://news.ycombinator.com/item?id=50862074) | Stradem | Europe | skills: react, typescript, agents; contract or part-time possible |
-| 79 | AI / LLM Engineer | [AI QA Trainer – LLM Evaluation](https://himalayas.app/companies/inv/jobs/ai-qa-trainer-llm-evaluation?utm_source=api) | Invisible Technologies | Worldwide | skills: python, rag, llm; contract or part-time possible |
-| 74 | AI / LLM Engineer | [AI Platform Engineer](https://himalayas.app/companies/deluxe/jobs/ai-platform-engineer?utm_source=api) | Deluxe | One European country | skills: python, rag, mlops, docker, aws, kubernetes; posted this week |
-| 71 | AI / LLM Engineer | [AI Engineer](https://himalayas.app/companies/b3-consulting-poland/jobs/ai-engineer?utm_source=api) | B3 Consulting Poland | One European country | skills: python, rag, llm, embeddings, react; posted this week |
-| 71 | AI / LLM Engineer | [Applied AI Engineer - Internal AI Platform & Enablement (80-100%, f::m::d)](https://himalayas.app/companies/online-doctor-ag/jobs/applied-ai-engineer-internal-ai-platform-enablement-80-100-f-m-d?utm_source=api) | Online Doctor AG | One European country | skills: python, llm, embeddings, fine-tuning, agents; asks for 3+ years |
-| 61 | Forward Deployed / Solutions Engineer | [Customer Engineer](https://himalayas.app/companies/noma-security/jobs/customer-engineer?utm_source=api) | Noma Security | One European country | skills: python, rag, llm, docker, aws, kubernetes; asks for 5+ years |
-| 60 | Backend Engineer | [Senior Backend Engineer / Feeld](https://jobicy.com/jobs/161264-senior-backend-engineer-feeld) | GT | Europe | skills: react, typescript, aws; senior-level title |
-| 60 | AI / LLM Engineer | [Generative AI Analyst / Danish (Denmark)](https://himalayas.app/companies/welo-global/jobs/generative-ai-analyst-danish-denmark?utm_source=api) | Welo Global | One European country | contract or part-time possible; posted this week |
-| 58 | Forward Deployed / Solutions Engineer | [Test Automation Engineer (f/m/d)](https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895) | ecosio | One European country | skills: docker, kubernetes; contract or part-time possible |
-| 58 | AI Trainer / Evaluator | [Arabic (Iraqi) Language Expert - AI Trainer](https://himalayas.app/companies/inv/jobs/arabic-iraqi-language-expert-ai-trainer?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
-| 58 | AI Trainer / Evaluator | [Arabic (Yemeni) Language Expert - AI Trainer](https://himalayas.app/companies/inv/jobs/arabic-yemeni-language-expert-ai-trainer?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
-| 58 | AI Trainer / Evaluator | [Coding Specialist (Fluent in German) – AI Trainer](https://himalayas.app/companies/inv/jobs/coding-specialist-fluent-in-german-ai-trainer?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
-| 58 | AI Trainer / Evaluator | [Coding Specialist - AI Trainer (Fluent in Italian)](https://himalayas.app/companies/inv/jobs/coding-specialist-ai-trainer-fluent-in-italian?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
-| 58 | AI Trainer / Evaluator | [Galician Trilingual Language Specialist – AI Trainer](https://himalayas.app/companies/inv/jobs/galician-trilingual-language-specialist-ai-trainer?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
-| 58 | AI Trainer / Evaluator | [German Translator – AI Trainer](https://himalayas.app/companies/inv/jobs/german-translator-ai-trainer?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
+| 78 | AI / LLM Engineer | [AI Engineer, Core Product](https://himalayas.app/companies/clera/jobs/ai-engineer-core-product?utm_source=api) | Clera | Worldwide | skills: python, rag, llm, agents; posted this week |
+| 72 | AI / LLM Engineer | [Agentic AI Lead (Architect)](https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/agentic-ai-lead-architect?utm_source=api) | Synthlane Technologies Private | Europe | skills: python, rag, llm, langchain, llamaindex, mlops; staff-level title |
+| 69 | AI / LLM Engineer | [Middle QA Engineer (API, Automation & LLM Quality)](https://himalayas.app/companies/helpware/jobs/middle-qa-engineer-api-automation-llm-quality?utm_source=api) | Helpware | One European country | skills: python, llm, aws; asks for 3+ years |
+| 68 | AI / LLM Engineer | [Senior Software Engineer - GenAI](https://himalayas.app/companies/stackandco/jobs/senior-software-engineer-genai?utm_source=api) | StackandCo | Europe | skills: python; senior-level title |
+| 60 | Full-Stack Engineer | [FullStack Developer - JavaScript/TypeScript (Remote, Germany; m/f/d)](https://himalayas.app/companies/knots-gmbh/jobs/fullstack-developer-javascript-typescript-remote-germany-m-f-d?utm_source=api) | Knots GmbH | One European country | skills: docker, react, typescript, aws; posted this week |
+| 59 | Backend Engineer | [Junior Software Engineer(HU)- Pega dev. career program](https://himalayas.app/companies/saltech-consulting/jobs/junior-software-engineer-hu-pega-dev-career-program?utm_source=api) | Saltech Consulting | One European country | skills: agents; junior-friendly title |
+| 59 | Backend Engineer | [Junior Software Engineer(PL) - Pega dev. career program](https://himalayas.app/companies/saltech-consulting/jobs/junior-software-engineer-pl-pega-dev-career-program?utm_source=api) | Saltech Consulting | One European country | skills: agents; junior-friendly title |
+| 55 | Full-Stack Engineer | [Product Engineer](https://himalayas.app/companies/wave-mobile-money/jobs/product-engineer?utm_source=api) | Wave Mobile Money | One European country | skills: python, postgres, react, typescript, kubernetes; asks for 5+ years |
+| 53 | Full-Stack Engineer | [Web Developer / Full Time (m/w/d)](https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627) | CONROO GmbH | One European country | skills: docker, typescript; posted this week |
+| 52 | Backend Engineer | [Senior Backend Engineer, Real-Time Data](https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data?utm_source=api) | Clera | Worldwide | skills: python, react, typescript; senior-level title |
+| 51 | Full-Stack Engineer | [Senior Full Stack Engineer](https://www.arbeitnow.co.uk/jobs/companies/kraken/remote-senior-full-stack-engineer-295505) | Kraken | Unclear (check) | skills: python, react, aws; senior-level title |
+| 45 | Full-Stack Engineer | [Senior Full-stack Laravel Developer](https://himalayas.app/companies/teamcubate-aps/jobs/senior-full-stack-laravel-developer?utm_source=api) | Teamcubate ApS | One European country | skills: docker, kubernetes; senior-level title |
+| 42 | Forward Deployed / Solutions Engineer | [Senior Solution Engineer - DACH](https://www.arbeitnow.ch/jobs/companies/sitecore/senior-solution-engineer-dach-bern-153525) | Sitecore | One European country | skills: react; senior-level title |
+| 42 | AI / LLM Engineer | [Principal Forward Deployed Engineer GenAI - Ireland Remote](https://himalayas.app/companies/stackandco/jobs/principal-forward-deployed-engineer-genai-ireland-remote?utm_source=api) | StackandCo | One European country | staff-level title; contract or part-time possible |
+| 36 | Backend Engineer | [Principal Software Engineer – Microscopy Data Management & Cloud Platform](https://himalayas.app/companies/revvity/jobs/principal-software-engineer-microscopy-data-management-cloud-platform-8385045172?utm_source=api) | Revvity | One European country | skills: python, docker, aws, kubernetes; staff-level title |
 
 ## Today's funnel
 
-- 34,876 postings collected
-- 28,622 not one of your roles
-- 1,256 US-only, 592 other regions, 2,491 not remote
-- 35 from agencies, 238 duplicates, 331 below the score cut-off
-- **1,311 matches**
+- 34,870 postings collected
+- 28,611 not one of your roles
+- 1,250 US-only, 598 other regions, 2,498 not remote
+- 33 from agencies, 234 duplicates, 334 below the score cut-off
+- **1,312 matches**
 
 ## Sources
 
-- greenhouse: ok, 14,751 fetched, 346 matched (159 of 159 boards answered, 8 no longer exist)
+- greenhouse: ok, 14,746 fetched, 346 matched (159 of 159 boards answered, 8 no longer exist)
 - lever: ok, 1,411 fetched, 10 matched (14 of 14 boards answered)
-- ashby: ok, 14,658 fetched, 767 matched (421 of 421 boards answered, 10 no longer exist)
+- ashby: ok, 14,659 fetched, 764 matched (421 of 421 boards answered, 10 no longer exist)
 - smartrecruiters: ok, 63 fetched, 7 matched (13 of 13 boards answered)
 - himalayas: ok, 2,000 fetched, 96 matched (newest 2,000 listings (100 pages))
 - remoteok: ok, 100 fetched, 1 matched
 - remotive: ok, 12 fetched, 2 matched
 - weworkremotely: ok, 100 fetched, 8 matched
-- jobicy: ok, 115 fetched, 12 matched (regions: europe, emea, anywhere)
-- arbeitnow: ok, 1,500 fetched, 6 matched (newest 1,500 listings (5 pages))
+- jobicy: ok, 113 fetched, 11 matched (regions: europe, emea, anywhere)
+- arbeitnow: ok, 1,500 fetched, 11 matched (newest 1,500 listings (5 pages))
 - workingnomads: ok, 38 fetched, 8 matched
 - hackernews: ok, 128 fetched, 48 matched (Ask HN: Who is hiring? (December 2026))
