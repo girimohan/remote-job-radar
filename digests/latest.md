@@ -1,6 +1,6 @@
 # Job radar, 2026-12-25
 
-**46 new** matching jobs today (1195 open in total). Top 15 new ones below.
+**48 new** matching jobs today (1202 open in total). Top 15 new ones below.
 
 Full list and application tracker: https://girimohan.github.io/remote-job-radar/
 
@@ -24,23 +24,23 @@ Full list and application tracker: https://girimohan.github.io/remote-job-radar/
 
 ## Today's funnel
 
-- 33,329 postings collected
-- 27,361 not one of your roles
-- 1,213 US-only, 568 other regions, 2,473 not remote
-- 21 from agencies, 201 duplicates, 297 below the score cut-off
-- **1,195 matches**
+- 33,333 postings collected
+- 27,362 not one of your roles
+- 1,214 US-only, 568 other regions, 2,473 not remote
+- 18 from agencies, 199 duplicates, 297 below the score cut-off
+- **1,202 matches**
 
 ## Sources
 
-- greenhouse: ok, 13,919 fetched, 323 matched (159 of 159 boards answered, 9 no longer exist)
+- greenhouse: ok, 13,926 fetched, 323 matched (159 of 159 boards answered, 9 no longer exist)
 - lever: ok, 1,391 fetched, 7 matched (14 of 14 boards answered)
-- ashby: ok, 13,944 fetched, 721 matched (421 of 421 boards answered, 10 no longer exist)
+- ashby: ok, 13,942 fetched, 721 matched (421 of 421 boards answered, 10 no longer exist)
 - smartrecruiters: ok, 80 fetched, 6 matched (13 of 13 boards answered)
-- himalayas: ok, 2,000 fetched, 45 matched (newest 2,000 listings (100 pages))
+- himalayas: ok, 2,000 fetched, 47 matched (newest 2,000 listings (100 pages))
 - remoteok: ok, 100 fetched, 0 matched
 - remotive: ok, 12 fetched, 1 matched
 - weworkremotely: ok, 100 fetched, 10 matched
-- jobicy: ok, 117 fetched, 5 matched (regions: europe, emea, anywhere)
-- arbeitnow: ok, 1,500 fetched, 19 matched (newest 1,500 listings (5 pages))
-- workingnomads: ok, 37 fetched, 9 matched
+- jobicy: ok, 117 fetched, 14 matched (regions: europe, emea, anywhere)
+- arbeitnow: ok, 1,500 fetched, 16 matched (newest 1,500 listings (5 pages))
+- workingnomads: ok, 36 fetched, 8 matched
 - hackernews: ok, 129 fetched, 49 matched (Ask HN: Who is hiring? (December 2026))
