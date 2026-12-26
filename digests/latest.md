@@ -1,6 +1,6 @@
 # Job radar, 2026-12-26
 
-**20 new** matching jobs today (1188 open in total). Top 15 new ones below.
+**21 new** matching jobs today (1181 open in total). Top 15 new ones below.
 
 Full list and application tracker: https://girimohan.github.io/remote-job-radar/
 
@@ -18,29 +18,29 @@ Full list and application tracker: https://girimohan.github.io/remote-job-radar/
 | 63 | Forward Deployed / Solutions Engineer | [AI Solutions Engineer - Agents & Automation](https://himalayas.app/companies/headquarters/jobs/ai-solutions-engineer-agents-automation-440837850?utm_source=api) | HeadQuarters | One European country | skills: python, llm, typescript, aws, agents; asks for 3+ years |
 | 58 | Forward Deployed / Solutions Engineer | [Forward Deployed Engineer (Perm, Italy, Remote + Travel)](https://himalayas.app/companies/nearform/jobs/forward-deployed-engineer-perm-italy-remote-travel?utm_source=api) | NearForm | One European country | skills: python, rag, llm, react, kubernetes, agents; asks for 8+ years |
 | 58 | Full-Stack Engineer | [Full Stack Engineer (Frontend-Leaning)](https://himalayas.app/companies/re-partners/jobs/full-stack-engineer-frontend-leaning-1559005491?utm_source=api) | RE Partners | One European country | skills: react, typescript; contract or part-time possible |
+| 55 | Backend Engineer | [Python Engineer – Data & ML Pipelines](https://himalayas.app/companies/bluegrid-d-o-o/jobs/python-engineer-data-ml-pipelines?utm_source=api) | BlueGrid D.O.O. | One European country | skills: python, pytorch; posted this week |
 | 54 | AI / LLM Engineer | [Lead/Staff Full Stack Engineer, AI Platform & Agents](https://himalayas.app/companies/wolters-kluwer/jobs/lead-staff-full-stack-engineer-ai-platform-agents?utm_source=api) | Wolters Kluwer | One European country | skills: python, rag, llm, langchain, docker, react; staff-level title |
 | 52 | Forward Deployed / Solutions Engineer | [Forward Deployed Engineer (IR-537)](https://himalayas.app/companies/intellectsoft/jobs/forward-deployed-engineer-ir-537?utm_source=api) | Intellectsoft | One European country | skills: python, docker, aws, kubernetes; asks for 5+ years |
-| 50 | Backend Engineer | [Senior Software Engineer](https://himalayas.app/companies/accelerant/jobs/senior-software-engineer?utm_source=api) | Accelerant | One European country | skills: react, typescript, aws; senior-level title |
 
 ## Today's funnel
 
-- 33,319 postings collected
-- 27,335 not one of your roles
-- 1,213 US-only, 581 other regions, 2,462 not remote
-- 35 from agencies, 206 duplicates, 299 below the score cut-off
-- **1,188 matches**
+- 33,322 postings collected
+- 27,364 not one of your roles
+- 1,207 US-only, 568 other regions, 2,459 not remote
+- 34 from agencies, 210 duplicates, 299 below the score cut-off
+- **1,181 matches**
 
 ## Sources
 
-- greenhouse: ok, 13,923 fetched, 323 matched (159 of 159 boards answered, 9 no longer exist)
+- greenhouse: ok, 13,928 fetched, 323 matched (159 of 159 boards answered, 9 no longer exist)
 - lever: ok, 1,391 fetched, 7 matched (14 of 14 boards answered)
-- ashby: ok, 13,938 fetched, 721 matched (421 of 421 boards answered, 10 no longer exist)
+- ashby: ok, 13,935 fetched, 721 matched (421 of 421 boards answered, 10 no longer exist)
 - smartrecruiters: ok, 80 fetched, 6 matched (13 of 13 boards answered)
-- himalayas: ok, 2,000 fetched, 31 matched (newest 2,000 listings (100 pages))
+- himalayas: ok, 2,000 fetched, 27 matched (newest 2,000 listings (100 pages))
 - remoteok: ok, 100 fetched, 0 matched
 - remotive: ok, 11 fetched, 1 matched
 - weworkremotely: ok, 100 fetched, 10 matched
-- jobicy: ok, 114 fetched, 12 matched (regions: europe, emea, anywhere)
-- arbeitnow: ok, 1,497 fetched, 20 matched (newest 1,497 listings (5 pages))
+- jobicy: ok, 116 fetched, 9 matched (regions: europe, emea, anywhere)
+- arbeitnow: ok, 1,496 fetched, 20 matched (newest 1,496 listings (5 pages))
 - workingnomads: ok, 36 fetched, 8 matched
 - hackernews: ok, 129 fetched, 49 matched (Ask HN: Who is hiring? (December 2026))
