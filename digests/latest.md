@@ -1,46 +1,46 @@
-# Job radar, 2026-12-26
+# Job radar, 2026-12-27
 
-**21 new** matching jobs today (1181 open in total). Top 15 new ones below.
+**17 new** matching jobs today (1178 open in total). Top 15 new ones below.
 
 Full list and application tracker: https://girimohan.github.io/remote-job-radar/
 
 | Score | Role | Job | Company | Open to | Why |
 |---|---|---|---|---|---|
-| 77 | AI / LLM Engineer | [Senior Full Stack Engineer, AI Platform & Agents](https://himalayas.app/companies/wolters-kluwer/jobs/senior-full-stack-engineer-ai-platform-agents-726264943?utm_source=api) | Wolters Kluwer | Europe | skills: python, rag, llm, langchain, docker, react; senior-level title |
-| 73 | Backend Engineer | [Software Engineer (Node.js/Angular.js) Career Opportunities at Dev.Pro - 01](https://himalayas.app/companies/dev-pro/jobs/software-engineer-node-js-angular-js-career-opportunities-at-dev-pro-01?utm_source=api) | Dev.Pro | Europe | skills: typescript, aws; asks for 3+ years |
-| 69 | Full-Stack Engineer | [Senior AI-Native Full-Stack Developer - Python + React](https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-python-react?utm_source=api) | Interactivated Solutions | Europe | skills: python, fastapi, rag, llm, docker, next.js; senior-level title |
-| 66 | Forward Deployed / Solutions Engineer | [Forward Deployed Engineer](https://himalayas.app/companies/aifano-gmbh/jobs/forward-deployed-engineer?utm_source=api) | AIFANO GmbH | One European country | skills: python, docker, next.js, react, typescript, aws; posted this week |
-| 66 | AI / LLM Engineer | [AI Engineer (m/w/d)](https://himalayas.app/companies/natuvion/jobs/ai-engineer-m-w-d?utm_source=api) | Natuvion | Europe | skills: python, rag, embeddings, fine-tuning; posted this week |
-| 64 | AI / LLM Engineer | [Senior Software Engineer – Agentic AI & Python](https://himalayas.app/companies/esko/jobs/senior-software-engineer-agentic-ai-python?utm_source=api) | Esko | One European country | skills: python, fastapi, rag, llm, docker, next.js; senior-level title |
-| 64 | AI / LLM Engineer | [AI Engineer](https://jobicy.com/jobs/171566-ai-engineer-9) | ShopFully | One European country | skills: python, typescript, aws; posted this week |
-| 63 | Forward Deployed / Solutions Engineer | [Senior AI Automation Engineer (n8n, Make, Python/JavaScript)](https://himalayas.app/companies/bambooworks/jobs/senior-ai-automation-engineer-n8n-make-python-javascript?utm_source=api) | Bamboo Works | One European country | skills: python, rag, llm, embeddings, typescript, agents; senior-level title |
-| 63 | Forward Deployed / Solutions Engineer | [AI Process Forward Deployed Engineer](https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163) | Camunda | Worldwide | skills: react, agents; posted this week |
-| 63 | Forward Deployed / Solutions Engineer | [AI Solutions Engineer - Agents & Automation](https://himalayas.app/companies/headquarters/jobs/ai-solutions-engineer-agents-automation-440837850?utm_source=api) | HeadQuarters | One European country | skills: python, llm, typescript, aws, agents; asks for 3+ years |
-| 58 | Forward Deployed / Solutions Engineer | [Forward Deployed Engineer (Perm, Italy, Remote + Travel)](https://himalayas.app/companies/nearform/jobs/forward-deployed-engineer-perm-italy-remote-travel?utm_source=api) | NearForm | One European country | skills: python, rag, llm, react, kubernetes, agents; asks for 8+ years |
-| 58 | Full-Stack Engineer | [Full Stack Engineer (Frontend-Leaning)](https://himalayas.app/companies/re-partners/jobs/full-stack-engineer-frontend-leaning-1559005491?utm_source=api) | RE Partners | One European country | skills: react, typescript; contract or part-time possible |
-| 55 | Backend Engineer | [Python Engineer – Data & ML Pipelines](https://himalayas.app/companies/bluegrid-d-o-o/jobs/python-engineer-data-ml-pipelines?utm_source=api) | BlueGrid D.O.O. | One European country | skills: python, pytorch; posted this week |
-| 54 | AI / LLM Engineer | [Lead/Staff Full Stack Engineer, AI Platform & Agents](https://himalayas.app/companies/wolters-kluwer/jobs/lead-staff-full-stack-engineer-ai-platform-agents?utm_source=api) | Wolters Kluwer | One European country | skills: python, rag, llm, langchain, docker, react; staff-level title |
-| 52 | Forward Deployed / Solutions Engineer | [Forward Deployed Engineer (IR-537)](https://himalayas.app/companies/intellectsoft/jobs/forward-deployed-engineer-ir-537?utm_source=api) | Intellectsoft | One European country | skills: python, docker, aws, kubernetes; asks for 5+ years |
+| 77 | AI / LLM Engineer | [AI Developer](https://himalayas.app/companies/kognitiv-academy-ltd/jobs/ai-developer?utm_source=api) | Kognitiv Academy Ltd | One European country | skills: python, rag, llm, embeddings, typescript, fine-tuning; asks for 3+ years |
+| 71 | Backend Engineer | [Software Engineer, AI Integrations - Remote](https://himalayas.app/companies/zyte/jobs/software-engineer-ai-integrations-remote?utm_source=api) | Zyte | One European country | skills: python, langchain, llamaindex, docker, typescript, aws; posted this week |
+| 69 | AI / LLM Engineer | [Senior AI Engineer (Defence)](https://himalayas.app/companies/kainos/jobs/senior-ai-engineer-defence?utm_source=api) | Kainos | One European country | skills: python, rag, pytorch, docker, aws, kubernetes; senior-level title |
+| 64 | AI / LLM Engineer | [AI Engineer NLP (Python & Go – Bridging ML and Platform)](https://himalayas.app/companies/artidis/jobs/ai-engineer-nlp-python-go-bridging-ml-and-platform-9834160713?utm_source=api) | ARTIDIS | One European country | skills: python, llm, langchain; posted this week |
+| 62 | Backend Engineer | [Software Engineer, Voice - Milan](https://himalayas.app/companies/indigo-ai/jobs/software-engineer-voice-milan?utm_source=api) | indigo.ai | One European country | skills: python, typescript, fine-tuning, agents; posted this week |
+| 61 | AI Trainer / Evaluator | [Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)](https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe) | Docplanner | Europe | contract or part-time possible; posted this week |
+| 60 | AI Trainer / Evaluator | [Coding Expert, AI Trainer](https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer?utm_source=api) | Wintermeyer Ventures | One European country | skills: python, docker, typescript, agents; contract or part-time possible |
+| 58 | Backend Engineer | [Software Engineer, Operations Research](https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898) | Circuithub | Unclear (check) | skills: python, agents; posted this week |
+| 58 | AI Trainer / Evaluator | [Khmer Language Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/khmer-language-specialist-ai-trainer?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
+| 58 | AI Trainer / Evaluator | [LaTeX Specialist - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/latex-specialist-freelance-ai-trainer-project?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
+| 58 | AI Trainer / Evaluator | [Medical Specialist (Fluent in Arabic) – AI Trainer](https://himalayas.app/companies/inv/jobs/medical-specialist-fluent-in-arabic-ai-trainer?utm_source=api) | Invisible Technologies | Worldwide | contract or part-time possible; posted this week |
+| 54 | AI / LLM Engineer | [Principal Python Engineer for Agentic AI](https://himalayas.app/companies/deutsche-telekom/jobs/principal-python-engineer-for-agentic-ai?utm_source=api) | Deutsche Telekom | One European country | skills: python, fastapi, llm, langchain, llamaindex, mlops; staff-level title |
+| 53 | Forward Deployed / Solutions Engineer | [Security Automation Engineer](https://himalayas.app/companies/revizto/jobs/security-automation-engineer?utm_source=api) | Revizto | One European country | skills: python, aws; asks for 3+ years |
+| 52 | Full-Stack Engineer | [Product Engineer (Mobile)](https://himalayas.app/companies/rounds/jobs/product-engineer-mobile?utm_source=api) | Rounds | Europe | asks for 5+ years; posted this week |
+| 51 | AI Trainer / Evaluator | [AI Trainer – Apprenticeships](https://himalayas.app/companies/lt-selection/jobs/ai-trainer-apprenticeships?utm_source=api) | LT Selection | One European country | skills: python; contract or part-time possible |
 
 ## Today's funnel
 
-- 33,322 postings collected
-- 27,364 not one of your roles
-- 1,207 US-only, 568 other regions, 2,459 not remote
-- 34 from agencies, 210 duplicates, 299 below the score cut-off
-- **1,181 matches**
+- 33,323 postings collected
+- 27,386 not one of your roles
+- 1,201 US-only, 560 other regions, 2,460 not remote
+- 31 from agencies, 208 duplicates, 299 below the score cut-off
+- **1,178 matches**
 
 ## Sources
 
-- greenhouse: ok, 13,928 fetched, 323 matched (159 of 159 boards answered, 9 no longer exist)
+- greenhouse: ok, 13,930 fetched, 323 matched (159 of 159 boards answered, 9 no longer exist)
 - lever: ok, 1,391 fetched, 7 matched (14 of 14 boards answered)
-- ashby: ok, 13,935 fetched, 721 matched (421 of 421 boards answered, 10 no longer exist)
+- ashby: ok, 13,934 fetched, 721 matched (421 of 421 boards answered, 10 no longer exist)
 - smartrecruiters: ok, 80 fetched, 6 matched (13 of 13 boards answered)
-- himalayas: ok, 2,000 fetched, 27 matched (newest 2,000 listings (100 pages))
-- remoteok: ok, 100 fetched, 0 matched
+- himalayas: ok, 2,000 fetched, 26 matched (newest 2,000 listings (100 pages))
+- remoteok: ok, 100 fetched, 2 matched
 - remotive: ok, 11 fetched, 1 matched
 - weworkremotely: ok, 100 fetched, 10 matched
-- jobicy: ok, 116 fetched, 9 matched (regions: europe, emea, anywhere)
-- arbeitnow: ok, 1,496 fetched, 20 matched (newest 1,496 listings (5 pages))
-- workingnomads: ok, 36 fetched, 8 matched
+- jobicy: ok, 113 fetched, 6 matched (regions: europe, emea, anywhere)
+- arbeitnow: ok, 1,500 fetched, 19 matched (newest 1,500 listings (5 pages))
+- workingnomads: ok, 35 fetched, 8 matched
 - hackernews: ok, 129 fetched, 49 matched (Ask HN: Who is hiring? (December 2026))
